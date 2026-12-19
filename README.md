@@ -25,7 +25,7 @@ Jika Windows mengenali Python sebagai `py`, ganti `python` dengan `py`. Browser 
 3. **Dataset & algoritma:** lima kategori, sumber dataset, kelas kompleksitas, dan kode tiga algoritma.
 
 ## Model matematika
-S_n = S_0 × (1 + r)^n, dengan r default 5% per bulan. S_0 adalah jumlah boughtInLastMonth per kategori, n periode (bulan), S_n unit proyeksi pada bulan ke-n, bukan jumlah kumulatif. Dataset adalah snapshot; r adalah asumsi skenario, bukan pertumbuhan historis.
+P_n = P_0 × (1 + r)^n, dengan r default 5% per bulan. P_0 adalah jumlah boughtInLastMonth per kategori, n periode (bulan), P_n unit proyeksi pada bulan ke-n, bukan jumlah kumulatif. Dataset adalah snapshot; r adalah asumsi skenario, bukan pertumbuhan historis.
 
 ## Tiga implementasi
 
