@@ -1,59 +1,91 @@
+
 # Sales Growth Simulator — Tubes AKA
 
-Aplikasi Python + Streamlit untuk simulasi pertumbuhan penjualan lima kategori produk Amazon dengan skenario pertumbuhan yang bisa diatur (default 5% per bulan), serta pengujian running time tiga algoritma perpangkatan.
+Aplikasi simulasi pertumbuhan penjualan e-commerce berbasis Python dan Streamlit untuk menganalisis perbandingan efisiensi algoritma Fast Exponentiation Iteratif, Fast Exponentiation Rekursif, dan Naive Iteratif.
 
-## Cara menjalankan di VS Code (Windows)
+## Studi Kasus
 
-1. Ekstrak ZIP dan buka folder AKA_Sales_Growth di VS Code.
-2. Buka Terminal > New Terminal.
-3. Jalankan:
+Simulasi menggunakan Amazon Products Dataset 2023 yang memuat 1.426.337 data produk dari 248 kategori. Lima kategori dengan jumlah pembelian tercatat tertinggi digunakan sebagai dasar proyeksi penjualan.
 
-```powershell
+Model pertumbuhan penjualan:
+
+$$P_n = P_0(1+r)^n$$
+
+Keterangan:
+- Pₙ: proyeksi penjualan pada bulan ke-n.
+- P₀: jumlah penjualan awal berdasarkan kolom boughtInLastMonth.
+- r: laju pertumbuhan per bulan.
+- n: jumlah bulan proyeksi.
+
+Nilai pertumbuhan awal sebesar 5% per bulan merupakan asumsi skenario simulasi, bukan pertumbuhan penjualan historis Amazon.
+
+## Fitur Aplikasi
+
+### 1. Simulasi Penjualan
+- Pengaturan persentase pertumbuhan dan periode proyeksi.
+- Pemilihan algoritma perpangkatan.
+- Grafik dan tabel proyeksi lima kategori produk.
+
+### 2. Pengujian Algoritma
+- Pemilihan algoritma yang akan dibandingkan.
+- Pengaturan ukuran input maksimum.
+- Tiga mode pengujian: Standar, Kasus Terbaik & Terburuk, dan Kustom.
+- Tabel dan grafik perbandingan running time.
+- Unduhan hasil pengujian dalam format CSV.
+
+### 3. Dataset & Algoritma
+- Informasi lima kategori produk.
+- Tabel kompleksitas algoritma.
+- Source code masing-masing algoritma.
+
+## Kompleksitas Algoritma
+
+| Algoritma | Time Complexity | Space Complexity |
+|---|---|---|
+| Naive Iterative | O(n) | O(1) |
+| Fast Iterative | O(log n) | O(1) |
+| Fast Recursive | O(log n) | O(log n) |
+
+## Metode Pengujian
+
+Pengujian menggunakan basis x = 1 + r dengan nilai awal 1,05. Ukuran input n merupakan nilai eksponen.
+
+Ukuran input standar:
+1, 10, 20, 50, 100, 200, 500, 800, 1000, 2000, 5000, dan 10000.
+
+Kasus terbaik dan terburuk menggunakan eksponen dengan pola biner satu digit 1 dan seluruh digit 1. Mode kustom memungkinkan pengguna menentukan ukuran input sendiri.
+
+Running time diukur dalam mikrodetik (µs) per pemanggilan fungsi menggunakan median dari lima pengukuran dengan jumlah pemanggilan batch adaptif. Hasil pengujian dapat berbeda tergantung perangkat dan kondisi pengukuran.
+
+## Struktur File
+
+| File | Keterangan |
+|---|---|
+| app.py | Antarmuka aplikasi Streamlit |
+| algorithms.py | Implementasi algoritma dan pengujian running time |
+| category_sales.csv | Data pembelian yang telah diagregasi per kategori |
+| requirements.txt | Dependensi Python |
+| test_algorithms.py | Pengujian otomatis algoritma |
+| README.md | Dokumentasi proyek |
+
+## Cara Menjalankan Aplikasi
+
+Buka folder proyek di VS Code, kemudian jalankan perintah berikut pada terminal:
+
+```bash
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Jika Windows mengenali Python sebagai `py`, ganti `python` dengan `py`. Browser akan membuka aplikasi (biasanya http://localhost:8501). Tekan Ctrl+C di terminal untuk menghentikan server.
+## Pengujian Otomatis
 
-## Fitur
-1. **Simulasi penjualan:** atur pertumbuhan (%) dan periode bulan, lalu pilih Fast Iterative, Fast Recursive, atau Naive Iterative. Lima kategori dengan baseline terbesar ditampilkan bersama tabel dan grafik.
-2. **Pengujian algoritma:** pilih algoritma yang dibandingkan (satu sampai tiga), tentukan input size maksimum, pilih mode ukuran input, lalu Jalankan pengujian.
-   - **Standar:** daftar ukuran tetap (1, 10, 20, 50, ... sampai maksimum).
-   - **Kasus terbaik & terburuk:** n = 2^k (terbaik: hanya squaring) dan n = 2^k - 1 (terburuk: semua bit bernilai 1), sampai maksimum. Tabel dan grafik diberi kolom/garis putus-putus "Kasus".
-   - **Kustom:** daftar n sendiri, dipisah koma (bilangan bulat, 1 sampai maksimum, paling banyak 40 nilai).
-   - Hasil berupa tabel dengan kolom Tercepat (selisih di bawah 20% dianggap seri, ditulis dengan tanda ≈), Percepatan Naive/Fast, dan Rasio Rec/Iter, grafik log-log, serta unduhan CSV. Kolom perbandingan hanya muncul jika algoritma terkait dipilih.
-3. **Dataset & algoritma:** lima kategori, sumber dataset, kelas kompleksitas, dan kode tiga algoritma.
-
-## Model matematika
-P_n = P_0 × (1 + r)^n, dengan r default 5% per bulan. P_0 adalah jumlah boughtInLastMonth per kategori, n periode (bulan), P_n unit proyeksi pada bulan ke-n, bukan jumlah kumulatif. Dataset adalah snapshot; r adalah asumsi skenario, bukan pertumbuhan historis.
-
-## Tiga implementasi
-
-| Algoritma | Time complexity | Space complexity |
-|---|---|---|
-| Fast Iterative | O(log n) | O(1) |
-| Fast Recursive | O(log n) | O(log n) |
-| Naive Iterative | O(n) | O(1) |
-
-Basis pengujian x = 1 + pertumbuhan pada tab Simulasi Penjualan (default 1.05). Input size n adalah eksponen, bukan jumlah baris CSV. Benchmark mengukur fungsi pangkat saja, bukan pembacaan data atau plotting. Waktu adalah median lima pengukuran per input dalam mikrodetik per pemanggilan; jumlah pemanggilan batch adaptif. Selisih di bawah sekitar 10-20% tidak dapat dibedakan dari derau pengukuran, dan hasil dapat berbeda sesuai perangkat dan kondisi pengukuran.
-
-## Isi folder
-- app.py: antarmuka aplikasi dan alur.
-- algorithms.py: algoritma, proyeksi, benchmark, ukuran input (standar, terbaik/terburuk, kustom), dan kolom perbandingan.
-- category_sales.csv: agregasi 248 kategori dari seluruh 1.426.337 baris data (aplikasi hanya memakai lima kategori terbesar).
-- preprocess.py: skrip reproduksi agregasi data asli.
-- requirements.txt: dependensi.
-- test_algorithms.py dan test_app.py: pengujian otomatis (fungsi dan antarmuka).
-- .streamlit/config.toml: tema.
-
-## Reproduksi data
-Opsional: letakkan dua CSV mentah dalam folder proyek lalu jalankan:
-```powershell
-python preprocess.py --products "amazon_products(1).csv" --categories "amazon_categories(2).csv"
-```
-Sumber: https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products
-
-## Tes
-```powershell
+```bash
 python -m unittest -v
 ```
+## Anggota Kelompok
+
+- Zahra Ari Syafina
+- Thania Evelina Munte
+- Grasfi Imanuela Cahyaningtyas
+
+S1 Informatika — Telkom University, 2026.
