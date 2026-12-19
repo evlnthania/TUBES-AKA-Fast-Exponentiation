@@ -1,0 +1,249 @@
+category_id,category_name,product_count,purchase_observations,nonzero_products,baseline_units
+170,Kitchen & Dining,4882,4882,4838,10432300
+47,Hair Care Products,8669,8669,8643,8012850
+162,Industrial & Scientific,4433,4433,3886,7093350
+167,Household Cleaning Supplies,8523,8523,7290,6875700
+49,Skin Care Products,8074,8074,8027,6612150
+135,Health & Household,724,724,721,6138000
+270,Toys & Games,20846,20846,12377,5858000
+173,Home Storage & Organization,15437,15437,8991,5356200
+180,Dog Supplies,8325,8325,8172,4576650
+130,Household Supplies,1942,1942,1804,4289000
+48,Makeup,8402,8402,7963,4158450
+165,Home Décor Products,8189,8189,7831,4073350
+198,Sports & Fitness,6662,6662,6460,4037850
+52,Personal Care Products,1301,1301,1284,4003700
+131,Health Care Products,3791,3791,2462,3717050
+126,Oral Care Products,4028,4028,3830,3578600
+51,"Foot, Hand & Nail Care Products",9535,9535,8281,3379300
+136,Sports Nutrition Products,4421,4421,3362,3075000
+50,Beauty Tools & Accessories,6080,6080,5975,3070700
+200,Sports & Outdoors,2654,2654,2595,2969650
+116,Women's Clothing,17393,17393,14358,2797000
+164,Bedding,8337,8337,7875,2716900
+11,Craft Supplies & Materials,7778,7778,7316,2680850
+163,Bath Products,8600,8600,7307,2455350
+177,Party Supplies,6935,6935,6806,2316150
+201,Home Appliances,7006,7006,5700,2311750
+132,Diet & Sports Nutrition,2291,2291,2274,2297450
+53,Shaving & Hair Removal Products,7626,7626,3306,2180450
+215,Tools & Home Improvement,1719,1719,1026,2143900
+10,"Painting, Drawing & Art Supplies",9346,9346,7674,2092300
+179,Cat Supplies,8950,8950,5139,1858700
+21,Automotive Replacement Parts,8289,8289,7665,1809150
+156,Food Service Equipment & Supplies,5921,5921,5890,1803250
+72,Office Electronics,9480,9480,5662,1786850
+30,Baby & Toddler Feeding Supplies,7650,7650,3514,1782400
+123,Women's Jewelry,17005,17005,10572,1773300
+205,Safety & Security,7157,7157,5416,1768700
+128,Wellness & Relaxation Products,4758,4758,4168,1744300
+17,Automotive Tools & Equipment,8195,8195,6888,1681750
+199,Outdoor Recreation,3550,3550,3399,1673700
+6,Sewing Products,8198,8198,6787,1509950
+230,Baby & Toddler Toys,9020,9020,4391,1475250
+223,Games & Accessories,7789,7789,6170,1452300
+133,Home Use Medical Supplies & Equipment,2734,2734,2393,1443550
+171,"Heating, Cooling & Air Quality",7522,7522,3024,1441300
+134,Sexual Wellness Products,4547,4547,3439,1406700
+23,Automotive Interior Accessories,8444,8444,6464,1382000
+110,Men's Clothing,18258,18258,6193,1363000
+219,Arts & Crafts Supplies,8313,8313,5603,1346550
+35,Baby Care Products,6676,6676,2158,1326750
+112,Men's Accessories,17679,17679,6383,1223350
+228,Sports & Outdoor Play Toys,9485,9485,6219,1220650
+146,Industrial Power & Hand Tools,6743,6743,5346,1139200
+13,Party Decorations,8611,8611,6777,1107950
+1,Beading & Jewelry Making,8246,8246,5827,1099750
+24,Automotive Exterior Accessories,8536,8536,6576,1069750
+129,Baby & Child Care Products,3791,3791,1540,1028150
+207,Power Tools & Hand Tools,3852,3852,3326,1026200
+120,Women's Accessories,13921,13921,6911,1020500
+151,Janitorial & Sanitation Supplies,5138,5138,2359,965100
+217,Toy Figures & Playsets,7973,7973,5769,924550
+255,Video Games,5310,5310,2608,923450
+166,Furniture,5829,5829,4814,883200
+76,Accessories & Supplies,4226,4226,678,832100
+175,Vacuum Cleaners & Floor Care,8283,8283,2838,827450
+225,Kids' Dress Up & Pretend Play,7585,7585,4688,812850
+19,Car Care,8659,8659,2051,772100
+41,"Nursery Furniture, Bedding & Décor",6331,6331,2917,743400
+168,Seasonal Décor,8810,8810,3141,728850
+16,Automotive Tires & Wheels,9396,9396,3047,720000
+12,Gift Wrapping Supplies,8664,8664,4486,701000
+218,Novelty Toys & Amusements,7432,7432,3429,700700
+29,Baby Diapering Products,2521,2521,360,688750
+105,Travel Accessories,16160,16160,2934,680900
+127,Vision Products,4258,4258,1320,635200
+221,Dolls & Accessories,7521,7521,3080,616400
+22,"Lights, Bulbs & Indicators",9238,9238,3572,608250
+81,Computers,7409,7409,762,533550
+118,Women's Handbags,18994,18994,3381,527400
+5,Scrapbooking & Stamping Supplies,5931,5931,3488,500500
+224,Learning & Education Toys,3575,3575,2089,471150
+208,Kitchen & Bath Fixtures,5796,5796,1303,463450
+227,Puzzles,7181,7181,3004,450600
+181,Fish & Aquatic Pets,7093,7093,2407,422650
+150,Lab & Scientific Products,7694,7694,2369,421600
+28,Motorcycle & Powersports,8487,8487,4267,408700
+210,Electrical Equipment,7854,7854,1558,404900
+216,Kids' Party Supplies,4241,4241,3954,401550
+91,Girls' Clothing,28619,28619,2730,395700
+33,Baby Safety Products,4668,4668,915,391750
+122,Women's Shoes,15626,15626,2991,389800
+32,Child Safety Car Seats & Accessories,2845,2845,802,372950
+42,Baby,4825,4825,1938,363350
+229,Stuffed Animals & Plush Toys,5398,5398,2731,353750
+159,Professional Dental Supplies,6196,6196,1699,347850
+43,Baby Boys' Clothing & Shoes,8858,8858,2355,347550
+176,Ironing Products,2353,2353,507,336050
+27,RV Parts & Accessories,6476,6476,2056,332200
+212,Building Supplies,7360,7360,1684,328750
+209,Lighting & Ceiling Fans,8497,8497,1069,327850
+204,"Paint, Wall Treatments & Supplies",5330,5330,2102,327650
+84,Boys' Clothing,24660,24660,2415,326000
+31,Pregnancy & Maternity Products,1343,1343,418,325350
+149,Electronic Components,1759,1759,893,298600
+211,Hardware,4421,4421,1066,293750
+220,Building Toys,6398,6398,1689,280250
+114,Men's Shoes,19822,19822,2146,275550
+38,Baby Activity & Entertainment Products,2010,2010,615,269700
+143,"Industrial Adhesives, Sealants & Lubricants",9085,9085,1660,266200
+158,Professional Medical Supplies,3852,3852,2120,262850
+3,Knitting & Crochet Supplies,8386,8386,1608,262100
+154,Fasteners,7928,7928,1838,261200
+65,Laptop Accessories,6763,6763,1697,252350
+161,Retail Store Fixtures & Equipment,4719,4719,2075,247050
+144,Material Handling Products,7407,7407,1175,245650
+95,Girls' Jewelry,18514,18514,1818,240750
+152,Occupational Health & Safety Products,4265,4265,2234,234750
+78,Vehicle Electronics,6346,6346,1211,222300
+124,Kids' Furniture,6568,6568,1023,219650
+153,Cutting Tools,8146,8146,1926,215400
+172,Kids' Home Store,1870,1870,1504,210350
+44,Baby Strollers & Accessories,2321,2321,631,210100
+160,Packaging & Shipping Supplies,6239,6239,936,205850
+45,Beauty & Personal Care,2876,2876,826,205300
+34,Toilet Training Products,1403,1403,382,204050
+9,"Arts, Crafts & Sewing Storage",7592,7592,904,197550
+36,Baby Travel Gear,3007,3007,680,191150
+174,Wall Art,8527,8527,1753,187200
+113,Men's Watches,12839,12839,992,175300
+213,Measuring & Layout,5163,5163,1255,172250
+253,"PlayStation 4 Games, Consoles & Accessories",6188,6188,931,172250
+260,"Nintendo Switch Consoles, Games & Accessories",5761,5761,406,171800
+73,Portable Audio & Video,8859,8859,536,167400
+142,Abrasive & Finishing Products,8646,8646,1288,160300
+106,Rain Umbrellas,1774,1774,360,154200
+231,"Tricycles, Scooters & Wagons",6890,6890,1086,149800
+4,Printmaking Supplies,5734,5734,763,145050
+145,"Test, Measure & Inspect",4370,4370,704,143700
+8,Needlework Supplies,8355,8355,866,128550
+39,Baby Gifts,4098,4098,638,127650
+184,Small Animal Supplies,6011,6011,925,126500
+107,Backpacks,9580,9580,1352,122600
+137,Stationery & Gift Wrapping Supplies,456,456,332,122350
+108,Luggage,3267,3267,506,113600
+236,Kids' Play Cars & Race Cars,4689,4689,597,112550
+46,Perfumes & Fragrances,882,882,223,110500
+69,Televisions & Video Products,8823,8823,390,104300
+141,Industrial Hardware,9364,9364,814,104100
+222,Kids' Electronics,4295,4295,591,103000
+178,Pet Bird Supplies,4396,4396,639,101400
+97,Girls' Shoes,10938,10938,762,96200
+157,Additive Manufacturing Products,7619,7619,800,94100
+264,Baby Girls' Clothing & Shoes,3266,3266,371,88900
+79,Camera & Photo,6169,6169,514,85350
+183,Reptiles & Amphibian Supplies,3583,3583,610,85000
+169,Home Lighting & Ceiling Fans,4073,4073,496,82350
+214,Welding & Soldering,7563,7563,757,81250
+99,Travel Duffel Bags,2401,2401,430,80950
+148,Filtration,5704,5704,428,77650
+20,Oils & Fluids,1458,1458,234,72800
+121,Women's Watches,6542,6542,447,68700
+2,Fabric Decorating,2179,2179,249,67400
+235,Kids' Play Trucks,2438,2438,448,65350
+147,"Hydraulics, Pneumatics & Plumbing",8723,8723,653,65150
+88,Boys' Jewelry,10868,10868,400,54900
+203,Pumps & Plumbing Equipment,7794,7794,464,53600
+87,Boys' Accessories,3660,3660,431,53050
+101,Travel Tote Bags,1716,1716,285,52900
+233,Toy Vehicle Playsets,2634,2634,302,50200
+7,Craft & Hobby Fabric,7665,7665,634,46650
+94,Girls' Accessories,3842,3842,413,46150
+75,Cell Phones & Accessories,3444,3444,70,42950
+82,Home Audio & Theater Products,4826,4826,317,42750
+262,"Xbox Series X & S Consoles, Games & Accessories",5645,5645,245,42300
+226,Puppets & Puppet Theaters,1655,1655,278,42000
+90,Boys' Shoes,5975,5975,339,39200
+139,Power Transmission Products,8777,8777,404,37300
+240,"Slot Cars, Race Tracks & Accessories",1366,1366,90,37200
+263,PC Games & Accessories,5069,5069,197,36850
+254,"Xbox One Games, Consoles & Accessories",3582,3582,286,35900
+71,Headphones & Earbuds,9242,9242,104,34150
+140,Industrial Materials,7839,7839,387,31400
+196,Smart Home: Other Solutions,140,140,47,31300
+206,Light Bulbs,9254,9254,171,28600
+63,Computer Components,8443,8443,232,27550
+18,Automotive Performance Parts & Accessories,9418,9418,283,27350
+182,Horse Supplies,3865,3865,247,25250
+89,Boys' Watches,492,492,104,23800
+261,"PlayStation 5 Consoles, Games & Accessories",5136,5136,176,23750
+138,Commercial Door Products,8066,8066,159,21750
+68,Wearable Technology,8089,8089,169,20400
+100,Messenger Bags,1244,1244,110,20100
+80,Security & Surveillance Equipment,6647,6647,134,19500
+109,Laptop Bags,5618,5618,250,19200
+239,Kids' Play Tractors,455,455,65,17450
+104,Suitcases,924,924,108,17300
+193,Smart Home: Vacuums and Mops,78,78,13,15550
+245,"Xbox 360 Games, Consoles & Accessories",3809,3809,131,15400
+14,Automotive Paint & Paint Supplies,842,842,65,15050
+155,Science Education Supplies,3652,3652,157,13550
+195,Smart Home: Lawn and Garden,76,76,34,12900
+26,Car Electronics & Accessories,1931,1931,142,12700
+234,Kids' Play Trains & Trams,526,526,71,12200
+252,"Wii U Games, Consoles & Accessories",968,968,80,12150
+15,Heavy Duty & Commercial Vehicle Equipment,5187,5187,103,12100
+197,Smart Home - Heating & Cooling,279,279,23,11600
+238,Kids' Play Buses,274,274,42,11400
+96,Girls' Watches,447,447,59,10700
+232,Finger Toys,1883,1883,79,9750
+77,Video Projectors,837,837,2,8100
+70,GPS & Navigation,6432,6432,64,7750
+98,Girls' School Uniforms,302,302,47,7250
+64,Tablet Accessories,8466,8466,63,7200
+250,Legacy Systems,1488,1488,101,6900
+40,Baby Stationery,1651,1651,67,5800
+185,Smart Home: New Smart Devices,42,42,7,4800
+103,Luggage Sets,149,149,26,4750
+83,Video Game Consoles & Accessories,770,770,52,4050
+60,Computer Networking,8250,8250,23,3400
+237,Kids' Play Boats,438,438,19,3150
+248,Mac Games & Accessories,1477,1477,13,3100
+251,"PlayStation Vita Games, Consoles & Accessories",593,593,17,3050
+244,"Wii Games, Consoles & Accessories",2292,2292,25,2550
+243,"PlayStation 3 Games, Consoles & Accessories",2700,2700,33,2100
+265,Boys' School Uniforms,280,280,12,1950
+259,Virtual Reality Hardware & Accessories,5104,5104,13,1850
+186,Smart Home: Voice Assistants and Hubs,50,50,1,1000
+25,Automotive Enthusiast Merchandise,253,253,11,800
+242,"Nintendo DS Games, Consoles & Accessories",2367,2367,9,750
+249,"Nintendo 3DS & 2DS Consoles, Games & Accessories",1192,1192,9,750
+56,Computer Monitors,3584,3584,5,600
+192,Smart Home: Plugs and Outlets,226,226,8,600
+191,Smart Home: Lighting,141,141,3,550
+241,"Sony PSP Games, Consoles & Accessories",1023,1023,3,500
+102,Garment Bags,40,40,4,450
+55,Data Storage,6120,6120,5,350
+57,Computers & Tablets,8364,8364,4,250
+74,eBook Readers & Accessories,582,582,3,200
+190,Smart Home: Security Cameras and Systems,276,276,1,200
+256,Online Video Game Services,94,94,2,150
+188,Smart Home: Home Entertainment,176,176,2,100
+66,Computer External Components,2507,2507,1,100
+54,Computer Servers,286,286,0,0
+58,Tablet Replacement Parts,2521,2521,0,0
+125,Gift Cards,139,139,0,0
+194,Smart Home Thermostats - Compatibility Checker,22,22,0,0
+187,Smart Home: Smart Locks and Entry,295,295,0,0
+189,Smart Home: WiFi and Networking,234,234,0,0
